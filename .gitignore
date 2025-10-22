@@ -40,3 +40,6 @@ Thumbs.db
 # Environment variables
 .env
 .env.local
+
+# Configuration (use config.example.py as template)
+config.py
